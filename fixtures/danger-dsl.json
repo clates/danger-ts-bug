@@ -1,0 +1,45 @@
+{
+  "danger": {
+    "git": {
+      "commits": [],
+      "created_files": [],
+      "deleted_files": [],
+      "modified_files": []
+    },
+    "github": {
+      "pr": {
+        "number": 1,
+        "title": "Repro",
+        "body": "Repro",
+        "base": {
+          "sha": "0000000000000000000000000000000000000000",
+          "repo": {
+            "name": "danger-ts-bug",
+            "full_name": "clates/danger-ts-bug",
+            "owner": {
+              "login": "clates"
+            }
+          }
+        },
+        "head": {
+          "sha": "1111111111111111111111111111111111111111",
+          "repo": {
+            "name": "danger-ts-bug",
+            "full_name": "clates/danger-ts-bug",
+            "owner": {
+              "login": "clates"
+            }
+          }
+        }
+      }
+    },
+    "settings": {
+      "github": {
+        "accessToken": "",
+        "baseURL": null,
+        "additionalHeaders": {}
+      },
+      "cliArgs": {}
+    }
+  }
+}

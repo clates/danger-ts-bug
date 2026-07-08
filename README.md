@@ -19,6 +19,22 @@ TypeScript 7.0.2 no longer exposes the TypeScript 6 programmatic API from
 
 ```sh
 npm install
+npm run repro:danger
+```
+
+Expected failure:
+
+```text
+TypeError: ts.getDefaultCompilerOptions is not a function
+    at typescriptify (.../node_modules/danger/distribution/runner/runners/utils/transpiler.js:158:30)
+```
+
+This command runs the real `danger@13.0.5` runner against `dangerfile.ts` with a
+minimal fixture DSL. It does not require a GitHub token or a real pull request.
+
+## Underlying TypeScript API Difference
+
+```sh
 npm run repro:ts7
 ```
 
@@ -49,7 +65,7 @@ npm test
 ```
 
 This command passes only when TypeScript 7 fails with the expected missing API
-and TypeScript 6 still exposes the API.
+and the real Danger runner fails through its TypeScript transpiler path.
 
 ## Docker Fragment
 
