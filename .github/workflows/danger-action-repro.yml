@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Run danger/danger-js@13.0.10
-        uses: danger/danger-js@13.0.10
+      - name: Run clates/danger-js with TypeScript locked
+        uses: clates/danger-js@fe7a73267dd574d295d08c35df40b593414fb09b
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
