@@ -1,0 +1,9 @@
+FROM node:20-slim
+
+WORKDIR /repro
+
+# Mirrors the non-hermetic part of danger/danger-js's action Dockerfile:
+#   RUN yarn remove 'typescript' --dev && yarn add 'typescript'
+RUN yarn init -y \
+  && yarn add typescript \
+  && node -e 'const ts = require("typescript"); console.log(ts.version); console.log(typeof ts.getDefaultCompilerOptions); ts.getDefaultCompilerOptions();'

@@ -1,0 +1,15 @@
+{
+  "name": "danger-ts-bug",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal reproduction for DangerJS TypeScript 7 API breakage.",
+  "scripts": {
+    "repro:ts7": "node scripts/check-typescript-api.js typescript",
+    "control:ts6": "node scripts/check-typescript-api.js typescript6",
+    "test": "node scripts/assert-repro.js"
+  },
+  "dependencies": {
+    "typescript": "7.0.2",
+    "typescript6": "npm:typescript@6.0.3"
+  }
+}
